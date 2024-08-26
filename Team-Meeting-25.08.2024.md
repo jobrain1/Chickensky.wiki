@@ -32,6 +32,6 @@
 
 ***
 
-## If you want to watch the full Video (Unvut) watch it here => 
+## If you want to watch the full Video (Uncut) watch it here => 
 
-[Youtube Video](https://youtu.be/q8V02EQyd1E)
+![](https://youtu.be/q8V02EQyd1E)
