@@ -34,4 +34,4 @@
 
 ## If you want to watch the full Video (Uncut) watch it here => 
 
-![](https://youtu.be/q8V02EQyd1E)
+[![](https://youtu.be/q8V02EQyd1E)](https://youtu.be/q8V02EQyd1E)
