@@ -24,3 +24,8 @@
 - 📅 **Aufgabenmanagement:** Die Erstellung einer Aufgaben- und Fristentabelle könnte die Effizienz des Teams steigern und die Verantwortlichkeiten 
       klarer definieren.
 - ⚔️ **Neuer Game-Modus:** Der neue Modus “Clash with the Clan” könnte frischen Wind in das Gameplay bringen und neue strategische Elemente einführen.
+
+
+***
+
+![](https://pasteboard.co/fpb52zWhcLam.png)
