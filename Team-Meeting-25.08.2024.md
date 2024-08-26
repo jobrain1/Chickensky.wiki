@@ -29,3 +29,9 @@
 ***
 
 ![NoteGPT_MindMap_1724679331571](https://github.com/user-attachments/assets/6c1b595a-e87e-4c61-8922-345b3034233d)
+
+***
+
+## If you want to watch the full Video (Unvut) watch it here => 
+
+[Youtube Video](https://youtu.be/q8V02EQyd1E)
