@@ -35,3 +35,10 @@
 ## If you want to watch the full Video (Uncut) watch it here => 
 
 https://youtu.be/q8V02EQyd1E
+
+
+***
+
+### Summarized by Jo_Brain
+
+© Jo_Brain (Chickensky Team)
